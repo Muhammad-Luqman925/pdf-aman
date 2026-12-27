@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.font-signature {
+  font-family: 'Caveat', cursive;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Styled DOCX preview for Word -> PDF rendering */
+.docx-render-content {
+  font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+  color: #1e293b;
+  line-height: 1.65;
+  font-size: 14px;
+}
+.docx-render-content h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+.docx-render-content h2 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 18px 0 8px;
+  color: #0f172a;
+}
+.docx-render-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 14px 0 6px;
+}
+.docx-render-content p {
+  margin: 0 0 10px;
+}
+.docx-render-content ul,
+.docx-render-content ol {
+  margin: 0 0 12px 20px;
+}
+.docx-render-content ul {
+  list-style-type: disc;
+}
+.docx-render-content ol {
+  list-style-type: decimal;
+}
+.docx-render-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+.docx-render-content th,
+.docx-render-content td {
+  border: 1px solid #cbd5e1;
+  padding: 6px 10px;
+  text-align: left;
+}
+.docx-render-content th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+.docx-render-content img {
+  max-width: 100%;
+  height: auto;
+  margin: 8px 0;
+}
